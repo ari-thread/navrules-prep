@@ -79,7 +79,7 @@ M = {
 "Q300-47": ("lights", "Rule 21(b) and Rule 25(a)", "A sailing vessel underway shows sidelights and a sternlight but no masthead light, so a single green light seen at night is her starboard sidelight."),
 "Q300-48": ("steering", "Rule 7(d)(i)", "Risk of collision shall be deemed to exist if the compass bearing of an approaching vessel does not appreciably change. A constant bearing with decreasing range means the vessels are closing on a steady bearing."),
 "Q300-49": ("lights", "Inland Rule 24(f)(i), 33 CFR 83.24(f)(i)", "Inland, a vessel being pushed ahead, not part of a composite unit, exhibits at the forward end sidelights and a special flashing light."),
-"Q301-1": ("lights", "Rule 21(b)", "The red sidelight shows from right ahead to 22.5 degrees abaft the port beam. A vessel northwest of you lies to the southeast of it; heading southwest puts you on her port beam, inside the red sector."),
+"Q301-1": ("lights", "Rule 21(b)", "The red sidelight shows from right ahead to 22.5 degrees abaft the port beam. You lie to the southeast of a vessel bearing northwest from you; heading southwest puts you on her port beam, inside the red sector."),
 "Q301-3": ("sound", "Inland Rule 14(a) and Rule 34(a)(i)(1)", "Inland, vessels meeting head-on pass port to port, and one short blast means \"I intend to leave you on my port side.\""),
 "Q301-4": ("steering", "Rule 3(g)", "A vessel restricted in her ability to maneuver is, from the nature of her work, unable to keep out of the way of another vessel."),
 "Q301-5": ("steering", "Rule 34(d) and Rule 8", "Five short and rapid blasts mean doubt. The give-way vessel should take early and substantial action, with the appropriate whistle signal."),

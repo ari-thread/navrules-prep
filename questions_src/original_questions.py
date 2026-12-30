@@ -335,8 +335,8 @@ q('lights','both','Shapes','What color are the shapes required by the Rules?',
  'Annex I, 33 CFR 84.06(a)')
 
 # ---------- Sound and light signals: Rules 32-37 ----------
-q('sound','both','Equipment','Which vessel must be provided with a bell in addition to a whistle?',
- ['A vessel of 20 meters or more in length','A vessel of 12 meters or more','A vessel of 50 meters or more','A vessel of 100 meters or more'],
+q('sound','both','Equipment','At what minimum length must a vessel be provided with a bell in addition to a whistle?',
+ ['20 meters','12 meters','50 meters','100 meters'],
  'Rule 33(a) requires a whistle on a vessel of 12 meters or more, a bell in addition on a vessel of 20 meters or more, and a gong in addition on a vessel of 100 meters or more.',
  'Rule 33(a)')
 q('sound','international','Maneuvering signals','Internationally, what does one short blast mean?',
@@ -377,7 +377,7 @@ q('sound','both','Restricted visibility','Which vessel sounds one prolonged foll
  'Rule 35(c)')
 q('sound','international','Restricted visibility','Internationally, which vessel at anchor sounds one prolonged followed by two short blasts instead of the anchor bell signal?',
  ['A vessel engaged in fishing, when at anchor','Any vessel at anchor under 50 meters','A pilot vessel at anchor','A vessel aground'],
- 'International Rule 35(d) says a vessel engaged in fishing, when at anchor, and a vessel restricted in her ability to maneuver when carrying out her work at anchor, sound the Rule 35(c) signal instead of the anchor signal. Inland Rule 35(d) is reserved.',
+ 'International Rule 35(d) says a vessel engaged in fishing, when at anchor, and a vessel restricted in her ability to maneuver when carrying out her work at anchor, sound the Rule 35(c) signal instead of the anchor signal. Inland Rule 35(d) is reserved because Inland Rule 35(c) already covers fishing and restricted-maneuverability vessels whether underway or at anchor.',
  'International Rule 35(d)')
 q('sound','both','Restricted visibility','What is the fog signal of a vessel aground, in addition to the bell signal?',
  ['Three separate and distinct strokes on the bell immediately before and after the rapid ringing of the bell','One prolonged blast','Three short blasts on the whistle','A gong sounded continuously'],

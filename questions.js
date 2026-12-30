@@ -1711,7 +1711,7 @@
    "Northwest (315°)"
   ],
   "answerIndex": 2,
-  "explanation": "The red sidelight shows from right ahead to 22.5 degrees abaft the port beam. A vessel northwest of you lies to the southeast of it; heading southwest puts you on her port beam, inside the red sector.",
+  "explanation": "The red sidelight shows from right ahead to 22.5 degrees abaft the port beam. You lie to the southeast of a vessel bearing northwest from you; heading southwest puts you on her port beam, inside the red sector.",
   "citation": "Rule 21(b)",
   "origin": "official",
   "sourceIds": [
@@ -3893,12 +3893,12 @@
   "section": "sound",
   "topic": "Equipment",
   "waters": "both",
-  "question": "Which vessel must be provided with a bell in addition to a whistle?",
+  "question": "At what minimum length must a vessel be provided with a bell in addition to a whistle?",
   "choices": [
-   "A vessel of 20 meters or more in length",
-   "A vessel of 12 meters or more",
-   "A vessel of 50 meters or more",
-   "A vessel of 100 meters or more"
+   "20 meters",
+   "12 meters",
+   "50 meters",
+   "100 meters"
   ],
   "answerIndex": 0,
   "explanation": "Rule 33(a) requires a whistle on a vessel of 12 meters or more, a bell in addition on a vessel of 20 meters or more, and a gong in addition on a vessel of 100 meters or more.",
@@ -4091,7 +4091,7 @@
    "A vessel aground"
   ],
   "answerIndex": 2,
-  "explanation": "International Rule 35(d) says a vessel engaged in fishing, when at anchor, and a vessel restricted in her ability to maneuver when carrying out her work at anchor, sound the Rule 35(c) signal instead of the anchor signal. Inland Rule 35(d) is reserved.",
+  "explanation": "International Rule 35(d) says a vessel engaged in fishing, when at anchor, and a vessel restricted in her ability to maneuver when carrying out her work at anchor, sound the Rule 35(c) signal instead of the anchor signal. Inland Rule 35(d) is reserved because Inland Rule 35(c) already covers fishing and restricted-maneuverability vessels whether underway or at anchor.",
   "citation": "International Rule 35(d)",
   "origin": "original",
   "sourceIds": [],

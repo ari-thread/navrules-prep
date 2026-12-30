@@ -104,8 +104,8 @@ def inland():
          "One short blast means “I am altering my course to starboard”; two short blasts mean “I am altering my course to port.” International Rule 34(a)."],
         ["Signal lights", "The maneuvering light may be an all-round white or yellow light, visible at least 2 miles. Inland Rule 34(b).",
          "The maneuvering light is an all-round white light, visible at least 5 miles. International Rule 34(b)."],
-        ["Overtaking in a narrow channel", "One short blast to overtake on the other vessel's starboard side; two short blasts to overtake on her port side. The vessel being overtaken sounds a similar signal if in agreement. Inland Rule 34(c).",
-         "Two prolonged blasts followed by one short blast to overtake on her starboard side; two prolonged followed by two short to overtake on her port side. Agreement is one prolonged, one short, one prolonged and one short blast. International Rule 34(c)."],
+        ["Overtaking signals", "When in sight of one another (not limited to narrow channels): one short blast to overtake on the other vessel's starboard side; two short blasts to overtake on her port side. The vessel being overtaken sounds a similar signal if in agreement. Inland Rule 34(c).",
+         "In a narrow channel or fairway when the vessel being overtaken must take action: two prolonged blasts followed by one short blast to overtake on her starboard side; two prolonged followed by two short to overtake on her port side. Agreement is one prolonged, one short, one prolonged and one short blast. International Rule 34(c)."],
         ["Downbound vessel with a following current", "On the Great Lakes, Western Rivers, or waters specified by the Secretary, a power-driven vessel proceeding downbound with a following current has the right-of-way over an upbound vessel. Inland Rules 9(a)(ii) and 14(d).",
          "No such provision. International Rules 9(a) and 14(a)."],
         ["Crossing a river", "On the Great Lakes, Western Rivers, or water specified by the Secretary, a power-driven vessel crossing a river keeps out of the way of a power-driven vessel ascending or descending the river. Inland Rule 15(b).",
@@ -121,8 +121,9 @@ def inland():
     ]
     body = "<section><h2>Side-by-side differences</h2><p>The Inland Navigation Rules apply on the inland waters of the United States, which include the navigable waters shoreward of the demarcation lines and the Great Lakes on the United States side of the International Boundary (Inland Rules 1(a) and 3(q)). The International Rules apply on the high seas and in all waters connected with the high seas and navigable by seagoing vessels (International Rule 1(a)). Most rules are the same. These are the differences that Rules of the Road questions often test.</p>" + table(["Topic", "Inland", "International"], rows) + "</section>"
     body += """<section><h2>Other Inland provisions</h2><ul>
-<li>A special flashing light is a yellow light flashing 50 to 70 times per minute, placed as far forward as practicable on the tow. Inland Rule 3(g).</li>
-<li>An air-cushion vessel operating in the non-displacement mode shows an all-round flashing yellow light in addition to the lights for a power-driven vessel. Inland Rule 23(b).</li>
+<li>A special flashing light is a yellow light flashing 50 to 70 times per minute over an arc of 180 to 225 degrees, placed as far forward as practicable on the tow. Inland Rule 21(g).</li>
+<li>On the Great Lakes, a power-driven vessel may carry an all-round white light in lieu of the second masthead light and sternlight. Inland Rule 23(e).</li>
+<li>Navigation lights and shapes may be lowered if necessary to pass under a bridge. Inland Rule 20(f).</li>
 <li>Law enforcement vessels may display a flashing blue light when engaged in direct law enforcement or public safety activities. 33 CFR 88.05.</li>
 <li>Vessels engaged in government sanctioned public safety activities may display an alternately flashing red and yellow light. It conveys no special privilege. 33 CFR 88.07.</li>
 </ul></section>"""
@@ -154,12 +155,12 @@ def lights():
         ["Vessel not under command", "Two balls in a vertical line", "Rule 27(a)"],
         ["Vessel aground", "Three balls in a vertical line", "Rule 30(d)"],
         ["Vessel restricted in her ability to maneuver", "Ball, diamond, ball in a vertical line", "Rule 27(b)"],
-        ["Towing, length of tow over 200 m", "Diamond shape", "Rule 24(a)"],
+        ["Towing, length of tow over 200 m", "Diamond shape", "Rule 24(a), (e)"],
         ["Vessel constrained by her draft (International only)", "Cylinder", "International Rule 28"],
         ["Vessel under sail and also propelled by machinery", "Cone, apex downward", "Rule 25(e)"],
         ["Vessel engaged in fishing", "Two cones, apexes together, in a vertical line", "Rule 26"],
     ]
-    body = "<section><h2>Diagrams</h2><p>These simple diagrams were drawn for this site. They show the vertical arrangement and colors of the all-round lights and the day shapes. They are not official illustrations and are not to scale.</p>" + diagrams.figure_html() + "</section>"
+    body = "<section><h2>Diagrams</h2><p>These simple diagrams were drawn for this site. They show the arrangement and colors of the identifying lights and the day shapes. They are not official illustrations and are not to scale.</p>" + diagrams.figure_html() + "</section>"
     body += "<section><h2>Navigation lights</h2>" + table(["Vessel", "Lights", "Rule"], lrows) + "</section>"
     body += "<section><h2>Day shapes</h2>" + table(["Vessel", "Shape", "Rule"], srows) + "</section>"
     body += """<section><h2>Colors and arcs</h2><ul>
@@ -190,11 +191,11 @@ def sound():
     ]
     f = [
         ["Power-driven vessel making way", "One prolonged blast", "Rule 35(a)"],
-        ["Power-driven vessel underway but stopped", "Two prolonged blasts", "Rule 35(b)"],
-        ["Not under command, restricted in ability to maneuver, sailing, fishing, or towing or pushing", "One prolonged followed by two short blasts", "Rule 35(c)"],
+        ["Power-driven vessel underway but stopped", "Two prolonged blasts, about 2 seconds apart", "Rule 35(b)"],
+        ["Not under command, restricted in ability to maneuver, sailing, fishing, towing or pushing (and, internationally, constrained by draft)", "One prolonged followed by two short blasts", "Rule 35(c)"],
         ["Vessel towed, if manned (the last vessel if more than one)", "One prolonged followed by three short blasts", "Rule 35(e)"],
         ["Vessel at anchor", "Bell rung rapidly for about 5 seconds at intervals of not more than 1 minute; gong after the bell if 100 m or more", "Rule 35(g)"],
-        ["Vessel aground", "The anchor bell signal, with three distinct strokes on the bell before and after it", "Rule 35(h)"],
+        ["Vessel aground", "The anchor bell signal (and gong if 100 m or more), with three distinct strokes on the bell immediately before and after the rapid ringing", "Rule 35(h)"],
         ["Pilot vessel on pilotage duty", "May add an identity signal of four short blasts", "Rule 35(k)"],
     ]
     body = "<section><h2>Blast lengths</h2><p>A short blast is about 1 second. A prolonged blast is from 4 to 6 seconds. Rule 32(b) and (c).</p></section>"
