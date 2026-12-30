@@ -1,0 +1,10 @@
+{
+  "name": "Nav Rules Field Prep — Rules of the Road",
+  "short_name": "Nav Rules Prep",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1c2c",
+  "theme_color": "#0b1c2c",
+  "icons": [{ "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

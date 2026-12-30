@@ -1,0 +1,18 @@
+# Nav Rules Field Prep
+
+> Nav Rules Field Prep is an independent study site for U.S. Coast Guard Rules of the Road exam modules, covering the Inland Navigation Rules (33 CFR Part 83) and the International Rules (COLREGs). It is for exam study only and must never be used to navigate a real vessel. It is not affiliated with or endorsed by the U.S. Coast Guard.
+
+The NMC Deck and Engineering Guide lists 50 questions for each Rules of the Road module, with a passing score of 90 for Q100 and Q300, 80 for Q301, and 70 for Q450. Exam content varies by credential. The bank has 209 questions: 111 official NMC sample questions, used word for word, and 98 written for this site from the cited rules. The official questions are published free by the Coast Guard.
+
+## Study app
+
+- [Nav Rules Field Prep app](https://navrules-prep.pages.dev/): Free diagnostic, free practice questions across every topic area, and a printable cheat sheet. Nav Rules Field Prep Pro ($19 one-time) unlocks the full question bank, unlimited timed 50-question practice exams, missed-question review, and weak-area review.
+
+## Free study pages
+
+- [Free Rules of the Road practice test with answers](https://navrules-prep.pages.dev/rules-of-the-road-practice-test)
+- [Rules of the Road exam guide](https://navrules-prep.pages.dev/oupv-six-pack-exam-guide)
+- [Inland vs International Rules of the Road](https://navrules-prep.pages.dev/inland-vs-international-rules)
+- [Navigation lights and day shapes](https://navrules-prep.pages.dev/navigation-lights-and-day-shapes)
+- [Sound signals and fog signals](https://navrules-prep.pages.dev/sound-and-fog-signals)
+- [Sources](https://navrules-prep.pages.dev/sources)

@@ -1,0 +1,47 @@
+{
+ "parsed": 150,
+ "illustration_questions_left_out": [
+  "Q100-22",
+  "Q100-27",
+  "Q100-33",
+  "Q100-37",
+  "Q100-45",
+  "Q300-8",
+  "Q300-20",
+  "Q300-22",
+  "Q300-23",
+  "Q300-35",
+  "Q300-41",
+  "Q300-45",
+  "Q300-50",
+  "Q301-2",
+  "Q301-6",
+  "Q301-14",
+  "Q301-17",
+  "Q301-18",
+  "Q301-20",
+  "Q301-24",
+  "Q301-37",
+  "Q301-43",
+  "Q301-44"
+ ],
+ "unique_text_questions": 113,
+ "dropped_after_rule_check": [
+  {
+   "ids": [
+    "Q300-36"
+   ],
+   "reason": "Keyed answer 'The Mississippi River System' conflicts with Inland Rule 3(q), which defines Inland Waters as waters shoreward of the demarcation lines and the U.S. side of the Great Lakes."
+  },
+  {
+   "ids": [
+    "Q300-46"
+   ],
+   "reason": "Keyed answer 'A vessel of special construction' is not stated by any current rule; International Rule 23(d)(iii) allows displacement only for power-driven vessels of less than 12 meters, and choice B ('12 meters in length') is not less than 12 meters."
+  }
+ ],
+ "official_kept": 111,
+ "original": 98,
+ "total": 209,
+ "free": 56
+}

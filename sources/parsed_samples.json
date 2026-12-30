@@ -1,0 +1,2102 @@
+[
+ {
+  "module": "Q100",
+  "num": 1,
+  "waters": "inland",
+  "question": "For the purpose of the Inland Navigation Rules, the term \"Inland Waters\" includes which of the following?",
+  "choices": [
+   "The coastline of the United States out to one mile offshore",
+   "The Great Lakes on the United States side of the boundary",
+   "The waters surrounding any islands of the U.S.",
+   "Any lakes within state boundaries"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 2,
+  "waters": "inland",
+  "question": "A law enforcement vessel patrolling a marine regatta may exhibit a flashing blue light or which of the following alternates?",
+  "choices": [
+   "two amber lights in a horizontal line",
+   "a fixed green light over a red flashing light",
+   "a high intensity flashing white light (strobe)",
+   "an alternately flashing red and yellow light"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 3,
+  "waters": "inland",
+  "question": "A commercial vessel engaged in public safety activities may display a(n) identity light(s). Which of the following is appropriate for these activities?",
+  "choices": [
+   "alternately flashing red and yellow light",
+   "flashing yellow light",
+   "alternately flashing blue and red light",
+   "flashing blue light"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 4,
+  "waters": "both",
+  "question": "What is a \"vessel restricted in her ability to maneuver\"?",
+  "choices": [
+   "A large tanker that is being towed as a dead ship to dry dock",
+   "A deep-draft vessel that can only navigate in a dredged channel",
+   "A vessel fishing with a bottom trawl that must remain on course",
+   "A vessel laying revetment mats to provide bank protection along a channel"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 5,
+  "waters": "both",
+  "question": "What is a vessel \"restricted in her ability to maneuver\"?",
+  "choices": [
+   "A vessel towing unable to deviate from her course",
+   "A vessel not under command",
+   "A vessel underway in fog",
+   "A vessel constrained by her draft"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 6,
+  "waters": "international",
+  "question": "You are operating a vessel in a narrow channel. Your vessel must stay within the channel to be navigated safely. Another vessel is crossing your course from starboard to port, and you are in doubt as to his intentions. According to Rule 9, which statement is TRUE?",
+  "choices": [
+   "You may sound at least five short and rapid blasts on the whistle",
+   "You are required to back down",
+   "You should sound one short blast to indicate that you are holding course and speed",
+   "You must sound one prolonged and two short blasts"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 7,
+  "waters": "international",
+  "question": "Which vessel shall avoid impeding the safe passage of a vessel constrained by her draft?",
+  "choices": [
+   "A sailing vessel",
+   "A vessel restricted in her ability to maneuver",
+   "A vessel not under command",
+   "All of the above"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 8,
+  "waters": "both",
+  "question": "When is a stand-on vessel FIRST allowed by the Rules to take action in order to avoid collision?",
+  "choices": [
+   "When the two vessels are less than half a mile from each other",
+   "The stand-on vessel is never allowed to take action",
+   "When collision is imminent",
+   "When the give-way vessel is not taking appropriate action to avoid collision"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 9,
+  "waters": "both",
+  "question": "Which is TRUE if your vessel is the stand-on vessel in a crossing situation?",
+  "choices": [
+   "you may change course and speed as the other vessel must keep clear",
+   "both vessels must keep their course and speed",
+   "the other vessel must keep its course and speed",
+   "you must keep your course and speed"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 10,
+  "waters": "both",
+  "question": "You are in charge of a stand-on vessel in a crossing situation. The other vessel is 1.5 miles to port. Which action should you take if you believe that risk of collision exists?",
+  "choices": [
+   "Immediately sound five short rapid blasts on the whistle",
+   "Take avoiding action only after providing the give-way vessel time to take action, and determining that her action is not appropriate",
+   "Hold course and speed until the point of extremis, and then sound five short blasts, taking whatever action will best avert collision",
+   "Take avoiding action immediately upon determining that risk of collision exists"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 11,
+  "waters": "both",
+  "question": "If two sailing vessels are running free with the wind on the same side, which one must keep clear of the other?",
+  "choices": [
+   "The one with the wind closest abeam",
+   "The one to windward",
+   "The one to leeward",
+   "The one with the wind closest astern"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 12,
+  "waters": "both",
+  "question": "You are underway in heavy fog. You hear the fog signal of a vessel which is somewhere ahead of your vessel. Which actions are you required to take?",
+  "choices": [
+   "Slow to moderate speed and navigate with caution",
+   "Stop engines and navigate with caution",
+   "Maintain speed and sound five short and rapid blasts",
+   "Slow to minimum to maintain course and navigate with caution"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 13,
+  "waters": "both",
+  "question": "You are underway in restricted visibility. You hear the fog signal of another vessel about 22° on your starboard bow. If danger of collision exists, which action(s) are you required to take?",
+  "choices": [
+   "Alter course to port to pass the other vessel on its port side",
+   "Alter course to starboard to pass around the other vessel's stern",
+   "Slow your engines and let the other vessel pass ahead of you",
+   "Slow to a minimum that the vessel can stay on course"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 14,
+  "waters": "both",
+  "question": "In fog you observe your radar and determine that risk of collision exists with a vessel which is 2 miles off your port bow. Which action should you take?",
+  "choices": [
+   "Take avoiding action as soon as possible",
+   "Sound five short and rapid blasts at two-minute intervals",
+   "Hold course and speed until the other vessel is sighted",
+   "Stop your engines"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 15,
+  "waters": "both",
+  "question": "What is TRUE when operating in fog and other vessels are detected by radar?",
+  "choices": [
+   "You should maneuver in ample time if a close-quarters situation is developing.",
+   "Long-range scanning will provide early warning of ALL other vessels within radar range.",
+   "You should make an ample change to port for a vessel crossing on the starboard bow.",
+   "You should determine the course and speed of all radar contacts at six minute intervals."
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 16,
+  "waters": "both",
+  "question": "You hear the fog signal of another vessel forward of your beam. Risk of collision may exist. You are required to take which action?",
+  "choices": [
+   "begin a radar plot",
+   "take all way off, if necessary",
+   "stop your engines",
+   "All of the above"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 17,
+  "waters": "international",
+  "question": "Which lights is a 45-meter power-driven vessel pushing ahead or towing alongside required to display?",
+  "choices": [
+   "Two all-round red lights at the masthead",
+   "Two masthead lights in a vertical line",
+   "A towing light above the stern light",
+   "Two towing lights in a vertical line"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 18,
+  "waters": "international",
+  "question": "You have sighted three red lights in a vertical line on another vessel dead ahead at night. Which vessel would display these lights?",
+  "choices": [
+   "A vessel dredging",
+   "A vessel moored over a wreck",
+   "A vessel aground",
+   "A vessel constrained by its draft"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 19,
+  "waters": "both",
+  "question": "You see another vessel approaching, and its compass bearing does not significantly change. What does this indicate?",
+  "choices": [
+   "a special circumstances situation exists",
+   "you are the stand-on vessel",
+   "risk of collision exists",
+   "the other vessel is dead in the water"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 20,
+  "waters": "both",
+  "question": "By radar alone, you detect a vessel ahead on a collision course, about 3 miles distant. Your radar plot shows this to be a meeting situation. Which action should you take?",
+  "choices": [
+   "Maintain course and speed and do not sound any whistle signals",
+   "Maintain course and speed and sound at least five short blasts of the whistle",
+   "Turn the vessel to port",
+   "Turn the vessel to starboard"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 21,
+  "waters": "both",
+  "question": "What is a requirement for any action taken to avoid collision?",
+  "choices": [
+   "When in sight of another vessel, any action taken must be accompanied by sound signals.",
+   "The action must be positive and made in ample time.",
+   "The action taken must include changing the speed of the vessel.",
+   "All of the above"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 22,
+  "waters": "both",
+  "question": "You are on Vessel \"A\" engaged in fishing in a narrow channel as shown in the illustration. Vessel \"B\" is a tanker proceeding in the channel. Vessel \"B\" sounds five short and rapid blasts. What action should you take?",
+  "choices": [
+   "maintain course and speed",
+   "sound one prolonged followed by two short blasts",
+   "not answer the whistle signals from vessel \"B\"",
+   "not impede the passage of vessel \"B\""
+  ],
+  "answer": "D",
+  "illustration": "D037RR"
+ },
+ {
+  "module": "Q100",
+  "num": 23,
+  "waters": "both",
+  "question": "Which is TRUE for a vessel using a traffic separation scheme?",
+  "choices": [
+   "only anchor in the separation zone",
+   "avoid anchoring in areas near the termination of the scheme",
+   "use the separation zone for navigating through the scheme if she is hindering other traffic due to her slower speed",
+   "avoid crossing traffic lanes, but if obliged to do so, shall cross on as small an angle as is practical"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 24,
+  "waters": "international",
+  "question": "A wing in ground (WIG) craft cannot comply with the spacing requirement for masthead lights. What is required in this situation?",
+  "choices": [
+   "The WIG's lights must comply as closely as possible, as determined by her government.",
+   "An all-round light should be substituted for the after masthead light and the stern light.",
+   "The WIG must carry only the lights that comply with the rules; the others may be omitted.",
+   "The WIG must be altered to permit full compliance with the rules."
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 25,
+  "waters": "inland",
+  "question": "Which is a characteristic of a \"special flashing light\"?",
+  "choices": [
+   "It must be of the same character and construction as the masthead light.",
+   "It is required for all vessels being pushed ahead as part of a composite unit.",
+   "It must show through an arc of not less than 180° nor more than 225°.",
+   "All of the above"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 26,
+  "waters": "inland",
+  "question": "Which statement is TRUE concerning lighting requirements for Great Lakes vessels?",
+  "choices": [
+   "Great Lakes vessels are exempted from the requirement to show yellow towing lights.",
+   "Sidelights for vessels over 50 meters are required to have only a two-mile range of visibility.",
+   "The showing of a forward masthead light is optional for vessels under 150 meters.",
+   "An all-round white light may be carried in lieu of the second masthead light and stern light."
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 27,
+  "waters": "inland",
+  "question": "Vessels \"A\" and \"B\" are meeting on a river as shown in the illustration and will pass 1/4 mile apart. Which is one of the lights on vessel \"B\" that you will see if you are on vessel \"A\"?",
+  "choices": [
+   "Yellow towing light",
+   "Red sidelight",
+   "Special flashing light",
+   "2 yellow towing lights"
+  ],
+  "answer": "C",
+  "illustration": "D041RR"
+ },
+ {
+  "module": "Q100",
+  "num": 28,
+  "waters": "inland",
+  "question": "What must a partially submerged object towed by a vessel show during the day?",
+  "choices": [
+   "black ball only when the length of the tow exceeds 200 meters in length",
+   "black ball",
+   "diamond shape only when the length of the tow exceeds 200 meters in length",
+   "diamond shape regardless of length of the tow"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 29,
+  "waters": "inland",
+  "question": "At night, which lights are required on barges moored in a group formation, more than two barges wide, and located where other vessels cannot navigate on both sides of the group?",
+  "choices": [
+   "Two unobstructed all-round white lights",
+   "Two red lights in a vertical line at the corner extremities of the group",
+   "All-round white lights placed at the corners of each barge in the group",
+   "Two unobstructed all-round yellow lights"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 30,
+  "waters": "both",
+  "question": "A vessel may exhibit lights other than those prescribed by the Rules as long as the additional lights meet which requirement(s)?",
+  "choices": [
+   "have a lesser range of visibility than the prescribed lights",
+   "are not the same color as either sidelight",
+   "do not impair the visibility or distinctive character of the prescribed lights",
+   "All of the above"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 31,
+  "waters": "both",
+  "question": "A power-driven vessel shows the same lights as which vessel?",
+  "choices": [
+   "a vessel engaged in towing, when not underway",
+   "a vessel towing astern",
+   "a sailing vessel",
+   "a pushing vessel and a vessel being pushed, when they are rigidly connected in a composite unit"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 32,
+  "waters": "both",
+  "question": "Which vessel may combine her sidelights and stern light in one lantern on the fore and aft centerline of the vessel?",
+  "choices": [
+   "A 16-meter sailing vessel",
+   "A 28-meter sailing vessel",
+   "A 25-meter power-driven vessel",
+   "Any non-self-propelled vessel"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 33,
+  "waters": "both",
+  "question": "You are underway at night, and you sight the lights shown in the illustration. You know these lights indicate which of the following?",
+  "choices": [
+   "A fishing vessel engaged in fishing",
+   "A sailing vessel",
+   "A dredge at work",
+   "A trawler dragging nets"
+  ],
+  "answer": "B",
+  "illustration": "D047RR"
+ },
+ {
+  "module": "Q100",
+  "num": 34,
+  "waters": "both",
+  "question": "When is a power-driven vessel \"not under command\" at night required to show her sidelights?",
+  "choices": [
+   "when at anchor",
+   "when moored to a buoy",
+   "when making headway",
+   "when making no headway"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 35,
+  "waters": "inland",
+  "question": "Which statement is TRUE concerning the fog signal of a canal boat 25 meters in length, anchored in a \"special anchorage area\" approved by the Secretary?",
+  "choices": [
+   "The vessel shall sound one blast of the whistle every 2 minutes.",
+   "The vessel shall sound three blasts on the whistle every 2 minutes.",
+   "The vessel shall ring a bell for 5 seconds every minute.",
+   "The vessel is not required to sound a fog signal."
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 36,
+  "waters": "inland",
+  "question": "You are approaching a sharp bend in a river. You have sounded a prolonged blast and it has been answered by a vessel on the other side of the bend. Which statement is TRUE?",
+  "choices": [
+   "Both vessels must immediately sound passing signals whether or not they are in sight of each other.",
+   "No further whistle signals are necessary.",
+   "The vessel downriver must stop her engines and navigate with caution.",
+   "If power-driven, both vessels must exchange passing signals when in sight and passing within half mile of each other."
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 37,
+  "waters": "international",
+  "question": "Vessel \"A\" is overtaking vessel \"B\" on open waters as shown in the illustration and will pass without changing course. What signal should vessel \"A\" sound?",
+  "choices": [
+   "At least five short and rapid blasts",
+   "Two short blasts",
+   "No whistle signal should be sounded",
+   "Two prolonged blasts followed by two short blasts"
+  ],
+  "answer": "C",
+  "illustration": "D017RR"
+ },
+ {
+  "module": "Q100",
+  "num": 38,
+  "waters": "international",
+  "question": "Two power-driven vessels are meeting. What would a two blast whistle signal by either vessel mean?",
+  "choices": [
+   "\"I am altering course to port\"",
+   "\"I desire to pass starboard to starboard\"",
+   "\"I intend to alter course to port\"",
+   "\"I desire to pass port to port\""
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 39,
+  "waters": "both",
+  "question": "Which is the duration of each prolonged blast on whistle signals used by a power-driven vessel in fog, whether making way or underway but not making way?",
+  "choices": [
+   "about one second",
+   "two to four seconds",
+   "four to six seconds",
+   "eight to ten seconds"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 40,
+  "waters": "both",
+  "question": "What is the duration of each blast of the whistle signals used in head-on and/or crossing situations?",
+  "choices": [
+   "about 1 second",
+   "2 to 4 seconds",
+   "4 to 6 seconds",
+   "8 to 10 seconds"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 41,
+  "waters": "both",
+  "question": "Which is TRUE when a vessel uses any sound or light signals to attract the attention of another vessel?",
+  "choices": [
+   "The signal cannot be mistaken for a signal authorized by the Rules",
+   "Special flashing yellow lights may be used to attract the attention of another vessel",
+   "White lights are not used to attract the attention of another vessel",
+   "The signal may be the continuous sounding of a foghorn"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 42,
+  "waters": "both",
+  "question": "Which vessel must have a gong, or other equipment which will make the sound of a gong?",
+  "choices": [
+   "A sailing vessel",
+   "A power-driven vessel over 75 meters",
+   "Any vessel over 100 meters",
+   "Any vessel over 50 meters"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 43,
+  "waters": "both",
+  "question": "Which statement is TRUE regarding equipment for bell and gong signals?",
+  "choices": [
+   "Manual sounding of the signals must always be possible.",
+   "A vessel of less than 12 meters in length need not have any sound signaling equipment.",
+   "Any vessel over 12 meters in length must be provided with a gong.",
+   "Signals must be able to be sounded manually and automatically."
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 44,
+  "waters": "both",
+  "question": "A vessel signals you three flashes on its maneuvering light. What is the meaning of this signal?",
+  "choices": [
+   "I am in doubt as to your actions",
+   "My engines are full speed astern",
+   "I am operating astern propulsion",
+   "I desire to overtake you"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 45,
+  "waters": "both",
+  "question": "Two power-driven vessels are crossing as shown in the illustration. Vessel \"A\" sounds three short blasts on the whistle. What is the meaning of this signal?",
+  "choices": [
+   "Vessel \"A\" proposes to cross ahead of the other vessel",
+   "Vessel \"A\" intends to hold course and speed",
+   "Vessel \"A\" is backing engines",
+   "Vessel \"A\" is sounding a signal of doubt"
+  ],
+  "answer": "C",
+  "illustration": "D042RR"
+ },
+ {
+  "module": "Q100",
+  "num": 46,
+  "waters": "both",
+  "question": "You are underway in fog when you hear the following signal: one short blast, one prolonged blast and one short blast in succession. Which of the following would it be?",
+  "choices": [
+   "A sailing vessel underway with the wind abaft the beam",
+   "A vessel towing",
+   "A power-driven vessel underway and making way through the water",
+   "A vessel at anchor"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 47,
+  "waters": "both",
+  "question": "While underway in a fog, you hear a whistle signal of one prolonged blast followed by two short blasts. This signal could be sounded by all of the following EXCEPT which vessel?",
+  "choices": [
+   "Being towed",
+   "Not under command",
+   "Fishing with trawls",
+   "Towing astern"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 48,
+  "waters": "both",
+  "question": "You are underway in fog when you hear the rapid ringing of a bell for five seconds followed by the sounding of a gong for five seconds. What does this signal indicate about the vessel?",
+  "choices": [
+   "Fishing in company with another vessel",
+   "More than 100 meters in length, at anchor",
+   "Fishing while making no way through the water",
+   "Aground"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 49,
+  "waters": "both",
+  "question": "You are underway and hear a vessel continuously sounding her fog whistle. What is this vessel indicating?",
+  "choices": [
+   "The vessel is in distress",
+   "The vessel desires to communicate by radio",
+   "The vessel is aground",
+   "The vessel desires a pilot"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q100",
+  "num": 50,
+  "waters": "both",
+  "question": "When a vessel signals her distress by means of a gun or other explosive signal, which firing intervals should be used?",
+  "choices": [
+   "Once an hour",
+   "Once every minute",
+   "Once every 10 minutes",
+   "Once every 3 minutes"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 1,
+  "waters": "both",
+  "question": "Two power-driven vessels are crossing so as to involve risk of collision. Which statement is TRUE, according to the Rules?",
+  "choices": [
+   "The give-way vessel should keep the other vessel to her starboard",
+   "The vessel which has the other on her own port side shall keep out of the way",
+   "If the give-way vessel takes action, she shall avoid changing course to starboard",
+   "If the stand-on vessel takes action, she shall avoid changing course to port"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 2,
+  "waters": "both",
+  "question": "A power-driven vessel shows the same lights as which vessel?",
+  "choices": [
+   "A sailing vessel",
+   "A vessel towing astern",
+   "A pushing vessel and a vessel being pushed, when they are rigidly connected in a composite unit",
+   "A vessel engaged in towing, when not underway"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 3,
+  "waters": "both",
+  "question": "You are underway in restricted visibility. You hear the fog signal of another vessel about 20° on your starboard bow. Risk of collision may exist. Which action should you take?",
+  "choices": [
+   "Alter course to starboard to pass around the other vessel",
+   "Slow your engines and let the other vessel pass ahead of you",
+   "Alter course to port to pass the other vessel on its port side",
+   "Reduce your speed to bare steerageway"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 4,
+  "waters": "inland",
+  "question": "A power-driven vessel proceeding downstream in a narrow channel on the Western Rivers sights another power-driven vessel moving upstream. Which vessel has the right of way?",
+  "choices": [
+   "The vessel located more towards the channel centerline",
+   "The vessel moving upstream against the current",
+   "The vessel moving downstream with a following current",
+   "The vessel sounding the first whistle signal"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 5,
+  "waters": "inland",
+  "question": "Your power-driven vessel is crossing a river on the Great Lakes System. A power-driven vessel is ascending the river, crossing your course from port to starboard. Which statement is TRUE?",
+  "choices": [
+   "The other vessel must hold as necessary to allow you to pass",
+   "Your vessel has the right of way, but you are directed not to impede the other vessel",
+   "You are required to propose the manner of passage",
+   "The vessel ascending the river has the right of way"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 6,
+  "waters": "both",
+  "question": "When do the Navigation Rules state that risk of collision shall be deemed to exist?",
+  "choices": [
+   "Whenever a vessel crosses ahead of the intended track of another vessel",
+   "If one vessel approaches another so as to be overtaking",
+   "If the bearing of an approaching vessel does not appreciably change",
+   "Whenever two vessels approach from opposite directions"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 7,
+  "waters": "both",
+  "question": "Which vessel should not impede the navigation of a power-driven vessel?",
+  "choices": [
+   "A sailing vessel",
+   "A vessel engaged in fishing",
+   "A vessel not under command",
+   "A seaplane"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 8,
+  "waters": "both",
+  "question": "Which label in the illustration represents the length of a vessel as defined by the Rules?",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C",
+  "illustration": "D086RR"
+ },
+ {
+  "module": "Q300",
+  "num": 9,
+  "waters": "both",
+  "question": "While underway in fog, you hear a vessel ahead sound two prolonged blasts on the whistle. Which action should you take?",
+  "choices": [
+   "Sound only fog signals until the other vessel is sighted",
+   "Sound whistle signals only if you change course",
+   "Not sound any whistle signals until the other vessel is sighted",
+   "Sound two blasts and change course to the left"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 10,
+  "waters": "both",
+  "question": "When navigating in thick fog with the radar on, which action should you take?",
+  "choices": [
+   "Station a look-out as low down and far forward as possible",
+   "Station the look-out in the wheelhouse to keep a continuous watch on the radar",
+   "Secure the sounding of fog signals until a vessel closes within five miles",
+   "Keep the radar on the shortest available range for early detection of approaching vessels"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 11,
+  "waters": "both",
+  "question": "Which statement applies to a situation where a sailing vessel is overtaking a power-driven vessel?",
+  "choices": [
+   "The sailing vessel must keep out of the way of the power-driven vessel",
+   "The vessel which has the other vessel to the right must keep out of the way",
+   "A \"special circumstance\" situation exists",
+   "The power-driven vessel must keep out of the way of the sailing vessel"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 12,
+  "waters": "both",
+  "question": "In restricted visibility, when must a towed vessel sound a fog signal?",
+  "choices": [
+   "When it is manned, regardless of its position in the tow",
+   "When it is last vessel in the tow",
+   "When it is the last vessel in the tow and it is carrying a crew",
+   "When it is the first vessel in the tow"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 13,
+  "waters": "inland",
+  "question": "Which of the following may be displayed by a law enforcement boat?",
+  "choices": [
+   "A flashing blue light",
+   "A flashing red light",
+   "A blue flag",
+   "A flashing amber light"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 14,
+  "waters": "both",
+  "question": "In fog you observe your radar and determine that risk of collision exists with a vessel which is 2 miles off your port bow. Which action should you take?",
+  "choices": [
+   "Stop your engines",
+   "Sound five short and rapid blasts at two-minute intervals",
+   "Hold course and speed until the other vessel is sighted",
+   "Take avoiding action as soon as possible"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 15,
+  "waters": "both",
+  "question": "A towing vessel has a barge in tow astern. What lights should the towing vessel exhibit at the stern?",
+  "choices": [
+   "Two towing lights in a vertical line",
+   "Two white lights in a vertical line",
+   "Only a stern light",
+   "A towing light above the stern light"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 16,
+  "waters": "both",
+  "question": "Which is TRUE for a vessel using a traffic separation scheme?",
+  "choices": [
+   "Only anchor in the separation zone",
+   "Avoid anchoring in areas near the termination of the scheme",
+   "Avoid crossing traffic lanes, but if obliged to do so, shall cross on as small an angle as is practical",
+   "Use the separation zone for navigating through the scheme if it is hindering other traffic due to its slower speed"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 17,
+  "waters": "inland",
+  "question": "Under the Inland Navigation Rules, what is the meaning of a one short blast signal used when meeting another vessel?",
+  "choices": [
+   "\"I am turning to port.\"",
+   "\"I intend to leave you on my starboard side.\"",
+   "\"I intend to leave you on my port side.\"",
+   "\"I am turning to starboard.\""
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 18,
+  "waters": "both",
+  "question": "When is a power-driven vessel \"not under command\" at night required to show its sidelights?",
+  "choices": [
+   "When making no headway",
+   "When moored to a buoy",
+   "When making headway",
+   "When at anchor"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 19,
+  "waters": "both",
+  "question": "You are approaching another vessel on crossing courses. It is about one mile distant and is on your starboard bow. You believe it will cross ahead of you but it sounds a whistle signal of five short blasts. Which action should you take?",
+  "choices": [
+   "Make a large course change, and slow down if necessary",
+   "Reduce speed slightly",
+   "Initiate a passing signal that will allow for a half mile clearance",
+   "Answer the signal and hold course and speed"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 20,
+  "waters": "both",
+  "question": "In the illustration which represents the arc of visibility of a red sidelight?",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "A",
+  "illustration": "D023RR"
+ },
+ {
+  "module": "Q300",
+  "num": 21,
+  "waters": "inland",
+  "question": "Which of the following is indicated by a vessel displaying a flashing blue light?",
+  "choices": [
+   "A work boat",
+   "A vessel engaged in a race",
+   "A law enforcement vessel",
+   "A vessel transferring hazardous cargo"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 22,
+  "waters": "inland",
+  "question": "You are on power-driven vessel \"A\" and power-driven vessel \"B\" desires to overtake you on the starboard side as shown in the illustration. After the vessels have exchanged one blast signals what action should you take?",
+  "choices": [
+   "Alter course to the left",
+   "Slow your vessel until vessel \"B\" has passed",
+   "Hold course and speed",
+   "Alter course to the left or right to give vessel \"B\" more sea room"
+  ],
+  "answer": "C",
+  "illustration": "D038RR"
+ },
+ {
+  "module": "Q300",
+  "num": 23,
+  "waters": "both",
+  "question": "Vessels \"A\" and \"B\" are power-driven vessels and crossing as shown in the illustration. Which statement is TRUE?",
+  "choices": [
+   "Vessel \"A\" must keep clear of vessel \"B\"",
+   "Vessel \"B\" should alter course to the right",
+   "The vessels should pass starboard to starboard",
+   "Vessel \"B\" should pass under the stern of vessel \"A\""
+  ],
+  "answer": "A",
+  "illustration": "D026RR"
+ },
+ {
+  "module": "Q300",
+  "num": 24,
+  "waters": "both",
+  "question": "Which situation would be a \"special circumstance\" under the Rules?",
+  "choices": [
+   "Vessel at anchor",
+   "High speed in fog",
+   "More than two vessels meeting",
+   "Two vessels crossing"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 25,
+  "waters": "inland",
+  "question": "Which is TRUE of a vessel downbound with a following current when meeting an upbound vessel on the Western Rivers?",
+  "choices": [
+   "Neither vessel has the right of way",
+   "It has the right of way only if it is power-driven",
+   "It must wait for a whistle signal from the upbound vessel",
+   "It does not have the right of way, since the other vessel is not crossing the river"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 26,
+  "waters": "inland",
+  "question": "Which of the following may be displayed by a commercial vessel engaged in public safety activities?",
+  "choices": [
+   "A flashing blue light",
+   "A flashing yellow light",
+   "An alternately flashing red and yellow light",
+   "An alternately flashing blue and red light"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 27,
+  "waters": "both",
+  "question": "In open waters, a vessel fishing is in a crossing situation with a vessel sailing. The sailing vessel is located on the fishing vessel's starboard side. Which vessel is the stand-on vessel?",
+  "choices": [
+   "The fishing vessel because it is to port of the sailing vessel",
+   "The sailing vessel because it is sailing",
+   "The fishing vessel because it is fishing",
+   "The sailing vessel because it is to starboard of the fishing vessel"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 28,
+  "waters": "inland",
+  "question": "What whistle signal would a power-driven vessel overtaking another in a narrow channel, and wishing to pass on the other vessel's port side sound?",
+  "choices": [
+   "Two short blasts",
+   "One short blast",
+   "Two prolonged blasts followed by one short blast",
+   "Two prolonged blasts followed by two short blasts"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 29,
+  "waters": "both",
+  "question": "You are at anchor in fog. The fog signal of a vessel underway has been steadily growing louder and the danger of collision appears to exist. In addition to your fog signal, what signal may be used to indicate the presence of your vessel?",
+  "choices": [
+   "Three blasts on the whistle; one short, one prolonged, and one short",
+   "Three blasts on the whistle; one prolonged, one short, and one prolonged",
+   "No signal other than your fog signal may be used",
+   "Three blasts on the whistle; one prolonged followed by two short"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 30,
+  "waters": "both",
+  "question": "Which of the following is TRUE of a distress signal?",
+  "choices": [
+   "Consists of 5 or more short blasts of the fog signal apparatus",
+   "Is used to indicate doubt about another vessel's intentions",
+   "May be used separately or with other distress signals",
+   "Consists of the raising and lowering of a large white flag"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 31,
+  "waters": "inland",
+  "question": "For the purpose of the Inland Navigation Rules, the term \"Inland Waters\" includes which of the following?",
+  "choices": [
+   "The waters surrounding any islands of the U.S.",
+   "Any lakes within state boundaries",
+   "The coastline of the United States out to one mile offshore",
+   "The Great Lakes on the United States side of the boundary"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 32,
+  "waters": "both",
+  "question": "A \"head-on\" situation shall be deemed to exist at night when which of the conditions are met?",
+  "choices": [
+   "The vessels will pass closer than half a mile",
+   "Both sidelights and masthead light(s) are visible",
+   "One sidelight and the masthead light are visible",
+   "Both vessels sound one prolonged blast"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 33,
+  "waters": "both",
+  "question": "You are under sail making 5 knots. The apparent wind is broad on the port beam at 10 knots. You see another sailing vessel dead ahead on a meeting course. What action is correct?",
+  "choices": [
+   "You must keep out of the way of the other vessel.",
+   "You are only required to maneuver if collision cannot be avoided by maneuver of the other vessel.",
+   "Both vessels must maneuver to avoid collision.",
+   "Only the other vessel must maneuver to avoid collision."
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 34,
+  "waters": "both",
+  "question": "Your vessel is underway in reduced visibility. You hear the fog signal of another vessel about 30° on your starboard bow. If danger of collision exists, which action(s) are you required to take?",
+  "choices": [
+   "Slow your engines and let the other vessel pass ahead of you",
+   "Reduce your speed to the minimum at which it can be kept on course",
+   "Alter course to port and pass the other vessel on its port side",
+   "Alter course to starboard to pass around the other vessel's stern"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 35,
+  "waters": "inland",
+  "question": "Two power-driven vessels are meeting in the situation as shown in the illustration and will pass within 1/2 mile of each other. What do two short blasts from either vessel mean?",
+  "choices": [
+   "\"I am altering my course to port.\"",
+   "\"I intend to leave you on my port side.\"",
+   "\"I am altering my course to starboard.\"",
+   "\"I intend to leave you on my starboard side.\""
+  ],
+  "answer": "D",
+  "illustration": "D037RR"
+ },
+ {
+  "module": "Q300",
+  "num": 36,
+  "waters": "inland",
+  "question": "For the purpose of the Inland Navigation Rules, the term \"Inland Waters\" includes which of the following?",
+  "choices": [
+   "U.S. waters out to three miles offshore",
+   "The St. Lawrence River to Anticosti Island",
+   "The Mississippi River System",
+   "The Great Lakes in their entirety"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 37,
+  "waters": "both",
+  "question": "You are approaching another vessel on crossing courses. It is about one mile distant and is on your starboard bow. You believe it will cross ahead of you, but it sounds a whistle signal of five short blasts. Which action should you take?",
+  "choices": [
+   "Initiate a passing signal that will allow for a half mile clearance",
+   "Reduce speed slightly",
+   "Answer the signal and hold course and speed",
+   "Make a large course change and slow down if necessary"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 38,
+  "waters": "both",
+  "question": "Which is a distress signal?",
+  "choices": [
+   "A flaming barrel of oil on deck",
+   "Sounding 5 short blasts on the whistle",
+   "Firing of green star shells",
+   "Answering a one blast whistle signal with two blasts"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 39,
+  "waters": "inland",
+  "question": "You are on a vessel that the Secretary has determined cannot comply with the spacing requirement for masthead lights. What is required in this situation?",
+  "choices": [
+   "An all-round light should be substituted for the after masthead light and the stern light",
+   "The vessel must carry only the lights that comply with the Navigation Rules; the others may be omitted",
+   "The vessel's lights must comply as closely as possible",
+   "The vessel must be altered to permit full compliance with the Navigation Rules"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 40,
+  "waters": "both",
+  "question": "If you are the stand-on vessel in a crossing situation, you may take action to avoid collision by your maneuver alone. When may this action be taken?",
+  "choices": [
+   "At any time you feel it is appropriate",
+   "Only when you have reached extremis",
+   "When you determine that your present course will cross ahead of the other vessel",
+   "When it becomes apparent to you that the give-way vessel is not taking appropriate action"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 41,
+  "waters": "both",
+  "question": "In the illustration item \"C\" shows the arc of visibility of which of the following?",
+  "choices": [
+   "Green sidelight",
+   "Red sidelight",
+   "Yellow flashing light",
+   "None of the above"
+  ],
+  "answer": "D",
+  "illustration": "D023RR"
+ },
+ {
+  "module": "Q300",
+  "num": 42,
+  "waters": "both",
+  "question": "Which vessel is NOT to be regarded as \"restricted in its ability to maneuver\"?",
+  "choices": [
+   "A pushing vessel and a vessel being pushed when connected in a composite unit",
+   "A vessel launching aircraft",
+   "A vessel servicing a navigation mark",
+   "A vessel transferring provisions while underway"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 43,
+  "waters": "both",
+  "question": "When is your vessel traveling at a \"safe speed\" as defined in the COLREGS?",
+  "choices": [
+   "When you can stop within your visibility range",
+   "When you can take proper and effective action to avoid collision",
+   "When you are traveling slower than surrounding vessels",
+   "When no wake comes from your vessel"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 44,
+  "waters": "inland",
+  "question": "A power-driven vessel proceeding downstream in a narrow channel on the Western Rivers sights another power-driven vessel moving upstream. Which vessel has the right of way?",
+  "choices": [
+   "The vessel moving downstream with a following current",
+   "The vessel located more towards the channel centerline",
+   "The vessel moving upstream against the current",
+   "The vessel sounding the first whistle signal"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 45,
+  "waters": "inland",
+  "question": "At night, you see the lights shown in the illustration. These lights are shown by what type of vessel?",
+  "choices": [
+   "A tug towing a barge astern",
+   "A tug pushing a barge ahead",
+   "A barge being pushed ahead",
+   "A barge being towed astern"
+  ],
+  "answer": "B",
+  "illustration": "D075RR"
+ },
+ {
+  "module": "Q300",
+  "num": 46,
+  "waters": "both",
+  "question": "The masthead light may be displaced from the centerline on which of the following vessels?",
+  "choices": [
+   "An air-cushion vessel in non-displacement mode",
+   "A power-driven vessel 12 meters in length",
+   "A vessel engaged in trolling",
+   "A vessel of special construction"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 47,
+  "waters": "both",
+  "question": "At night you sight a vessel displaying a single green light. Which vessel have you sighted?",
+  "choices": [
+   "A small motorboat underway",
+   "A vessel drifting",
+   "A vessel at anchor",
+   "A sailing vessel underway"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 48,
+  "waters": "both",
+  "question": "In which situation would risk of collision definitely exist?",
+  "choices": [
+   "A vessel is on your starboard quarter, range decreasing, bearing is constant",
+   "A vessel is broad on your starboard beam, range decreasing, bearing changing rapidly to the right",
+   "A vessel is 22 degrees abaft your port beam, range increasing, bearing is constant",
+   "A vessel is 22 degrees on your port bow, range increasing, bearing changing slightly to the right"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 49,
+  "waters": "inland",
+  "question": "What lights are required for a barge being pushed ahead, not being part of a composite unit?",
+  "choices": [
+   "Sidelights and a stern light",
+   "Sidelights and a special flashing light",
+   "Sidelights, a special flashing light, and a stern light",
+   "Sidelights, a towing light, and a stern light"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q300",
+  "num": 50,
+  "waters": "inland",
+  "question": "Vessels \"A\" and \"B\" are meeting on a river as shown in the illustration and will pass 1/4 mile apart. Which statement is TRUE?",
+  "choices": [
+   "The vessels should exchange two blast signals and pass port to port",
+   "Whistle signals must be exchanged in all cases when passing within one half mile of each other",
+   "If a passing agreement is reached by radiotelephone, whistle signals are optional, and the vessels should pass starboard to starboard as agreed",
+   "The vessels should pass port to port and must sound whistle signals only if either vessel changes course"
+  ],
+  "answer": "C",
+  "illustration": "D029RR"
+ },
+ {
+  "module": "Q301",
+  "num": 1,
+  "waters": "both",
+  "question": "You see a red sidelight bearing NW (315°). That vessel may be heading in which direction?",
+  "choices": [
+   "West (270°)",
+   "East (090°)",
+   "Southwest (225°)",
+   "Northwest (315°)"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 2,
+  "waters": "both",
+  "question": "Which label in the illustration represents the length of a vessel as defined by the Navigation Rules?",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C",
+  "illustration": "D086RR"
+ },
+ {
+  "module": "Q301",
+  "num": 3,
+  "waters": "inland",
+  "question": "Your power-driven vessel is meeting another vessel head-on that involves a risk of collision. To comply with the steering and sailing rules what action should you take?",
+  "choices": [
+   "Sound at least five short and rapid blasts",
+   "Exchange two short blasts",
+   "Exchange one short blast",
+   "Sound one prolonged and two short blasts"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 4,
+  "waters": "both",
+  "question": "By definition, which vessel is unable to keep out of the way of another vessel?",
+  "choices": [
+   "A vessel engaged in fishing",
+   "A vessel restricted in ability to maneuver",
+   "A sailing vessel",
+   "A vessel towing"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 5,
+  "waters": "both",
+  "question": "You are approaching another vessel on crossing courses. It is approximately half a mile distant and is presently on your starboard bow. You believe it will cross ahead of you. It then sounds a whistle signal of five short blasts. Which action should you take?",
+  "choices": [
+   "Reduce speed slightly to make sure it will have room to pass",
+   "Wait for another whistle signal from the other vessel and comply with that signal",
+   "Make a large course change, accompanied by the appropriate whistle signal, and slow down if necessary",
+   "Answer the signal and hold course and speed"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 6,
+  "waters": "inland",
+  "question": "You are on vessel \"A\", and vessel \"B\" desires to overtake you on your starboard side as shown in the illustration. After the vessels have exchanged one blast signals what action should you take?",
+  "choices": [
+   "Alter course to the right to give vessel \"B\" more sea room",
+   "Hold course and speed",
+   "Slow your vessel until vessel \"B\" has passed",
+   "Alter course to the left to give vessel \"B\" more sea room"
+  ],
+  "answer": "B",
+  "illustration": "D031RR"
+ },
+ {
+  "module": "Q301",
+  "num": 7,
+  "waters": "both",
+  "question": "On open waters, a power-driven vessel shall keep out of the way of which of the following?",
+  "choices": [
+   "a vessel that is overtaking it",
+   "a sailing vessel",
+   "a seaplane on the water",
+   "a vessel on its port side that is crossing its course"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 8,
+  "waters": "both",
+  "question": "When navigating in restricted visibility, what action shall a power-driven vessel take?",
+  "choices": [
+   "Operate at a speed to be able to stop in the distance of its visibility",
+   "When making way, sound one prolonged blast at intervals of not more than one minute",
+   "Have the engines ready for immediate maneuver",
+   "Stop its engines when hearing a fog signal forward of its beam, even if risk of collision does not exist"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 9,
+  "waters": "both",
+  "question": "You are in charge of a stand-on vessel in a crossing situation. The other vessel is 1.5 miles to port. Which action should you take if you believe that risk of collision exists?",
+  "choices": [
+   "Hold course and speed until the point of extremis, and then sound five short blasts, taking whatever action will best avert collision",
+   "Immediately sound five short and rapid blasts on the whistle",
+   "Take avoiding action only after providing the give-way vessel time to take action, and determining that its action is not appropriate",
+   "Take avoiding action immediately upon determining that risk of collision exists"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 10,
+  "waters": "both",
+  "question": "A vessel may exhibit lights other than those prescribed by the Rules as long as the additional lights comply with which requirement(s)?",
+  "choices": [
+   "They are not the color of either sidelight",
+   "They do not interfere with the keeping of a proper look-out",
+   "They have a lesser range than the prescribed lights",
+   "They are only exhibited by commercial vessels"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 11,
+  "waters": "both",
+  "question": "Which vessel may combine its sidelights and stern light in one lantern on the fore and aft centerline of the vessel?",
+  "choices": [
+   "A 25-meter power-driven vessel",
+   "A 28-meter sailing vessel",
+   "Any non-self-propelled vessel",
+   "A 16-meter sailing vessel"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 12,
+  "waters": "both",
+  "question": "Which of the following is TRUE of a distress signal?",
+  "choices": [
+   "Consists of 5 or more short blasts of the fog signal apparatus",
+   "May be used separately or with other distress signals",
+   "Consists of the raising and lowering of a large white flag",
+   "Is used to indicate doubt about another vessel's intentions"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 13,
+  "waters": "inland",
+  "question": "Which of the following lights may be exhibited by a vessel trawling in close proximity to other fishing vessels?",
+  "choices": [
+   "A red light over a white light in a vertical line",
+   "Two white lights in a vertical line",
+   "Two fixed yellow lights in a vertical line",
+   "A white light over a red light in a vertical line"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 14,
+  "waters": "inland",
+  "question": "You are on power-driven vessel \"A\" and power-driven vessel \"B\" desires to overtake you on the starboard side as shown in the illustration. After the vessels have exchanged one blast signals what action should you take?",
+  "choices": [
+   "Hold course and speed",
+   "Alter course to the left",
+   "Slow your vessel until vessel \"B\" has passed",
+   "Alter course to the left or right to give vessel \"B\" more sea room"
+  ],
+  "answer": "A",
+  "illustration": "D038RR"
+ },
+ {
+  "module": "Q301",
+  "num": 15,
+  "waters": "inland",
+  "question": "You are underway in a narrow channel, and are being overtaken by another power-driven vessel. The overtaking vessel sounds the signal indicating his intention to pass you on your starboard side. What is your signal of agreement?",
+  "choices": [
+   "One short blast",
+   "Two prolonged blasts",
+   "One prolonged, one short, one prolonged, and one short blast in that order",
+   "Two prolonged followed by two short blasts"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 16,
+  "waters": "both",
+  "question": "A vessel nearing a bend where other vessels may be obscured is required to sound which signal?",
+  "choices": [
+   "Two short blasts",
+   "One long blast",
+   "One short blast",
+   "One prolonged blast"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 17,
+  "waters": "both",
+  "question": "At night a vessel displaying the lights shown in the illustration is doing which of the following?",
+  "choices": [
+   "Fishing",
+   "Drifting",
+   "Anchored",
+   "Being towed"
+  ],
+  "answer": "C",
+  "illustration": "D065RR"
+ },
+ {
+  "module": "Q301",
+  "num": 18,
+  "waters": "inland",
+  "question": "At night, you see the lights shown in the illustration. These lights are shown by what type of vessel?",
+  "choices": [
+   "A barge being pushed ahead",
+   "A barge being towed astern",
+   "A tug pushing a barge ahead",
+   "A tug towing a barge astern"
+  ],
+  "answer": "C",
+  "illustration": "D075RR"
+ },
+ {
+  "module": "Q301",
+  "num": 19,
+  "waters": "both",
+  "question": "In restricted visibility, when must a towed vessel sound a fog signal?",
+  "choices": [
+   "When it is last vessel in the tow",
+   "When it is manned, regardless of its position in the tow",
+   "When it is the first vessel in the tow",
+   "When it is the last vessel in the tow and it is carrying a crew"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 20,
+  "waters": "inland",
+  "question": "Vessel \"A\" is power-driven and overtaking power-driven vessel \"B\" as shown in the illustration below and will pass without changing course. What signal should vessel \"A\" sound?",
+  "choices": [
+   "Two short blasts",
+   "One prolonged blast",
+   "One short blast",
+   "No signal"
+  ],
+  "answer": "A",
+  "illustration": "D017RR"
+ },
+ {
+  "module": "Q301",
+  "num": 21,
+  "waters": "inland",
+  "question": "A commercial vessel engaged in public safety activities may display a(n) identity light(s). Which of the following is appropriate for these activities?",
+  "choices": [
+   "A flashing blue light",
+   "A flashing yellow light",
+   "An alternately flashing red and yellow light",
+   "An alternately flashing blue and red light"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 22,
+  "waters": "both",
+  "question": "You are at anchor in fog. The fog signal of a vessel underway has been steadily growing louder and the danger of collision appears to exist. In addition to your fog signal, what signal may be used to indicate the presence of your vessel?",
+  "choices": [
+   "Three blasts on the whistle; one short, one prolonged, and one short.",
+   "No signal other than your fog signal may be used.",
+   "Three blasts on the whistle; one prolonged followed by two short.",
+   "Three blasts on the whistle; one prolonged, one short, and one prolonged."
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 23,
+  "waters": "both",
+  "question": "The stern light shall be positioned such that it will show from dead astern to how many degrees on each side of the stern of the vessel?",
+  "choices": [
+   "22.5°",
+   "67.5°",
+   "112.5°",
+   "135.0°"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 24,
+  "waters": "inland",
+  "question": "You are on power-driven vessel \"I\" that is within half a mile of, and in sight of power-driven vessel \"II\" as shown in the illustration. Vessel \"II\" sounds one short blast. What action should you take if you agree?",
+  "choices": [
+   "Sound one short blast and hold course and speed",
+   "Hold course and speed and sound no signal",
+   "Sound one short blast and slow down or turn to starboard",
+   "Sound at least five short and rapid blasts and slow to moderate speed"
+  ],
+  "answer": "A",
+  "illustration": "D036RR"
+ },
+ {
+  "module": "Q301",
+  "num": 25,
+  "waters": "both",
+  "question": "A sailing vessel is NOT required to keep out of the way of which vessel?",
+  "choices": [
+   "A vessel restricted in her ability to maneuver",
+   "A vessel engaged in fishing",
+   "A vessel not under command",
+   "A power-driven vessel"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 26,
+  "waters": "both",
+  "question": "At night you sight a vessel displaying a single green light. Which vessel have you sighted?",
+  "choices": [
+   "A vessel at anchor",
+   "A small motorboat underway",
+   "A vessel drifting",
+   "A sailing vessel underway"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 27,
+  "waters": "both",
+  "question": "In open waters, a vessel fishing is in a crossing situation with a vessel sailing. The sailing vessel is located on the fishing vessel's starboard side. Which vessel is the stand-on vessel?",
+  "choices": [
+   "The sailing vessel because it is sailing",
+   "The sailing vessel because it is to starboard of the fishing vessel",
+   "The fishing vessel because it is to port of the sailing vessel",
+   "The fishing vessel because it is fishing"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 28,
+  "waters": "both",
+  "question": "The Navigation Rules state that certain factors are to be taken into account when determining safe speed. Which is one of the factors?",
+  "choices": [
+   "Maximum speed of your vessel",
+   "Air temperature",
+   "Radio communications that are available",
+   "Current"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 29,
+  "waters": "both",
+  "question": "A vessel hearing a fog signal forward of its beam has not determined if risk of collision exists. As per Navigation Rule 19(e), what shall it reduce speed to?",
+  "choices": [
+   "A safe speed",
+   "Bare steerageway",
+   "Half speed",
+   "A moderate speed"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 30,
+  "waters": "both",
+  "question": "Which statement applies to a situation where a sailing vessel is overtaking a power-driven vessel?",
+  "choices": [
+   "A \"special circumstance\" situation exists.",
+   "The vessel which has the other vessel to the right must keep out of the way.",
+   "The sailing vessel must keep out of the way of the power-driven vessel.",
+   "The power-driven vessel must keep out of the way of the sailing vessel."
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 31,
+  "waters": "both",
+  "question": "A vessel is being propelled both by sail and by engines. Under the Navigation Rules, the vessel is in which category?",
+  "choices": [
+   "A power-driven vessel",
+   "The vessel is not covered under any category",
+   "A sail vessel",
+   "A \"special circumstance\" vessel"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 32,
+  "waters": "both",
+  "question": "What is the required fog signal for a manned vessel being towed at night?",
+  "choices": [
+   "One prolonged followed by two short blasts",
+   "One prolonged followed by one short blast",
+   "One prolonged followed by three short blasts",
+   "Two prolonged blasts"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 33,
+  "waters": "inland",
+  "question": "For the purpose of the Inland Navigation Rules, the term \"Inland Waters\" includes which of the following?",
+  "choices": [
+   "Any lakes within state boundaries",
+   "The coastline of the United States out to one mile offshore",
+   "The waters surrounding any islands of the U.S.",
+   "The Great Lakes on the United States side of the boundary"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 34,
+  "waters": "inland",
+  "question": "You are overtaking another power-driven vessel in a narrow channel. The other vessel will have to move to allow you to pass. You wish to overtake the other vessel and leave her on your starboard side. What should be your first whistle signal?",
+  "choices": [
+   "Two prolonged blasts followed by one short blast",
+   "Two prolonged blasts followed by two short blasts",
+   "One short blast",
+   "Two short blasts"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 35,
+  "waters": "inland",
+  "question": "Under the Inland Navigation Rules, what is the meaning of a one short blast signal used when meeting another vessel?",
+  "choices": [
+   "\"I am turning to starboard.\"",
+   "\"I am turning to port.\"",
+   "\"I intend to leave you on my starboard side.\"",
+   "\"I intend to leave you on my port side.\""
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 36,
+  "waters": "both",
+  "question": "Which situation would be a \"special circumstance\" under the Navigation Rules?",
+  "choices": [
+   "Two vessels crossing",
+   "Speed in fog",
+   "Three vessels meeting",
+   "Vessel at anchor"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 37,
+  "waters": "inland",
+  "question": "Vessels \"A\" and \"B\" are meeting on a river as shown in the illustration and will pass 1/4 mile apart. Which statement is TRUE?",
+  "choices": [
+   "The vessels should exchange two blast signals and pass port to port",
+   "If a passing agreement is reached by radiotelephone, whistle signals are optional, and the vessels should pass starboard to starboard as agreed",
+   "Whistle signals must be exchanged in all cases when passing within one half mile of each other",
+   "The vessels should pass port to port and must sound whistle signals only if either vessel changes course"
+  ],
+  "answer": "B",
+  "illustration": "D029RR"
+ },
+ {
+  "module": "Q301",
+  "num": 38,
+  "waters": "both",
+  "question": "What is the duration of a \"short blast\" on the whistle?",
+  "choices": [
+   "1 second",
+   "4 to 6 seconds",
+   "8 to 12 seconds",
+   "12 to 15 seconds"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 39,
+  "waters": "both",
+  "question": "Which of the signals, other than a distress signal, can be used by a vessel to attract attention?",
+  "choices": [
+   "A red star shell",
+   "A burning barrel",
+   "The vessel's searchlight",
+   "An orange smoke signal"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 40,
+  "waters": "inland",
+  "question": "Which statement is TRUE concerning a passing agreement made by radiotelephone?",
+  "choices": [
+   "Such an agreement is prohibited by the Rules.",
+   "Whistle signals must still be exchanged when passing within half a mile of each other.",
+   "A vessel which has made such an agreement must also sound whistle signals.",
+   "If agreement is reached by radiotelephone, whistle signals are optional."
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 41,
+  "waters": "both",
+  "question": "By day, when it is impracticable for a small vessel engaged in diving operations to display the shapes for a vessel engaged in underwater operations, which shall it display?",
+  "choices": [
+   "Three black balls in a vertical line",
+   "Two red balls in a vertical line",
+   "A black cylinder",
+   "A rigid replica of the International Code flag \"A\""
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 42,
+  "waters": "both",
+  "question": "In a crossing situation of two power-driven vessels, the vessel which has the other on her own starboard side shall take which action?",
+  "choices": [
+   "Change course to port to keep out of the way",
+   "Reduce its speed",
+   "If the circumstances of the case admit, avoid crossing ahead of the other",
+   "Reduce to bare steerageway"
+  ],
+  "answer": "C",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 43,
+  "waters": "inland",
+  "question": "Vessels \"A\" and \"B\" are meeting on a river as shown in the illustration and will pass 1/4 mile apart. Which statement is TRUE?",
+  "choices": [
+   "The vessels should exchange two blast whistle signals and pass port to port",
+   "Whistle signals must be exchanged in all situations when passing within one half mile",
+   "The vessels should pass port to port and must sound whistle signals only if either vessel changes course",
+   "If a passing agreement is reached by radiotelephone whistle signals are optional"
+  ],
+  "answer": "D",
+  "illustration": "D029RR"
+ },
+ {
+  "module": "Q301",
+  "num": 44,
+  "waters": "both",
+  "question": "You see ONLY the light shown in the illustration. Which type of vessel are you observing?",
+  "choices": [
+   "A vessel engaged in fishing",
+   "A vessel on pilotage duty",
+   "A sailing vessel",
+   "A law enforcement vessel"
+  ],
+  "answer": "C",
+  "illustration": "D080RR"
+ },
+ {
+  "module": "Q301",
+  "num": 45,
+  "waters": "both",
+  "question": "When is a stand-on vessel FIRST allowed by the Navigation Rules to take action in order to avoid collision?",
+  "choices": [
+   "When the give-way vessel is not taking appropriate action to avoid collision",
+   "The stand-on vessel is never allowed to take action",
+   "When the two vessels are less than half a mile from each other",
+   "When collision is imminent"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 46,
+  "waters": "both",
+  "question": "At night you sight a vessel displaying one green light. What is indicated by this light configuration?",
+  "choices": [
+   "A small motorboat underway",
+   "A vessel at anchor",
+   "A vessel drifting",
+   "A sailboat underway"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 47,
+  "waters": "inland",
+  "question": "If you were coming up on another power-driven vessel from dead astern and desired to overtake on the other vessel's starboard side, which whistle signal would you sound?",
+  "choices": [
+   "One short blast",
+   "One prolonged blast",
+   "Two short blasts",
+   "Two prolonged blasts followed by two short blasts"
+  ],
+  "answer": "A",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 48,
+  "waters": "both",
+  "question": "When is a stand-on vessel in a crossing situation allowed to take action?",
+  "choices": [
+   "When the vessels will pass within one mile",
+   "When it becomes apparent that the give-way vessel is not taking appropriate action",
+   "When the relative speed of the vessels indicates collision in less than six minutes",
+   "When on a collision course"
+  ],
+  "answer": "B",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 49,
+  "waters": "both",
+  "question": "You are approaching a bend in a channel. You cannot see around the bend because of the height of the bank. Which action are you required to take in accordance with the Navigation Rules?",
+  "choices": [
+   "Sound passing signals to any other vessel that may be on the other side of the bend",
+   "Stop engines and navigate with caution",
+   "Stay in the middle of the channel",
+   "Sound a whistle blast of 4 to 6 seconds duration"
+  ],
+  "answer": "D",
+  "illustration": null
+ },
+ {
+  "module": "Q301",
+  "num": 50,
+  "waters": "inland",
+  "question": "Which of the following is indicated by a vessel displaying a flashing blue light?",
+  "choices": [
+   "A law enforcement vessel",
+   "A vessel engaged in a race",
+   "A work boat",
+   "A vessel transferring hazardous cargo"
+  ],
+  "answer": "A",
+  "illustration": null
+ }
+]

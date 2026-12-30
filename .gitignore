@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.wrangler/
+node_modules/
+deploy/
+
+# Raw agency downloads stay local: HTML snapshots, PDFs that contain illustrations, and page extracts.
+sources/*.html
+sources/*.pdf
+sources/*.xml
+sources/*.webfetch.md
+sources/handbook.txt
+sources/inland_rules.txt
+sources/intl_rules.txt
+sources/navcen_amalgamated.txt
+sources/dump.txt
+sources/unique.txt
+sources/s33.json

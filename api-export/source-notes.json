@@ -1,0 +1,41 @@
+{
+ "site": "Nav Rules Field Prep",
+ "retrieved": "2026-12-30",
+ "questionCount": 209,
+ "officialCount": 111,
+ "writtenForSiteCount": 98,
+ "sources": [
+  {
+   "title": "NMC sample examination Q100, Rules of the Road: Inland and International",
+   "url": "https://www.dco.uscg.mil/Portals/9/NMC/pdfs/examinations/q100_ror_inland-international.pdf"
+  },
+  {
+   "title": "NMC sample examination Q300, Rules of the Road: Inland",
+   "url": "https://www.dco.uscg.mil/Portals/9/NMC/pdfs/examinations/q300_rules_of_the_road-inland.pdf"
+  },
+  {
+   "title": "NMC sample examination Q301, Rules of the Road: Inland",
+   "url": "https://www.dco.uscg.mil/Portals/9/NMC/pdfs/examinations/q301_rules_of_the_road-inland.pdf"
+  },
+  {
+   "title": "NMC Deck and Engineering Guide, August 2014",
+   "url": "https://www.dco.uscg.mil/Portals/9/NMC/pdfs/examinations/deck_engineering_guide_as_of_3_24_14.pdf"
+  },
+  {
+   "title": "eCFR 33 CFR Parts 83-88, Inland Navigation Rules, as of 2026-12-28",
+   "url": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E"
+  },
+  {
+   "title": "USCG Navigation Rules and Regulations Handbook, corrected August 2024",
+   "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/navRules/Handbook/Nav%20Rules%20Handbook_Corrected_08-12-2024.pdf"
+  }
+ ],
+ "terms": "Official sample questions are U.S. federal government works, not subject to copyright in the United States (17 U.S.C. 105). Illustration pages of the sample examinations say further reproduction is prohibited without permission; no illustrations are included, and questions that depend on one are omitted.",
+ "proposedEndpoints": [
+  "GET /v1/navrules/questions?section=&waters=&origin=&limit=",
+  "GET /v1/navrules/questions/{id}",
+  "GET /v1/navrules/reference",
+  "GET /v1/navrules/exam?count=50"
+ ],
+ "note": "Not deployed. For a later pay-per-request API. Exam study only."
+}
