@@ -338,3 +338,6 @@ dialog::backdrop { background: rgba(0,0,0,.75); }
 .guide th, .guide td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
 .guide th { background: var(--panel-2); }
 .table-wrap { overflow-x: auto; }
+
+/* Phone widths: wrap the section nav so no item is cut off at the edge. */
+@media (max-width: 700px) { .main-nav { flex-wrap: wrap; justify-content: flex-start; overflow-x: visible; row-gap: 0; column-gap: 6px; } }
