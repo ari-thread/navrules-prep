@@ -96,7 +96,7 @@ class Bank(unittest.TestCase):
 class Pages(unittest.TestCase):
     def test_no_leftover_branding(self):
         for name in PAGES + ["app.js", "config.js", "unlock.js", "sw.js", "reference.js", "manifest.webmanifest", "llms.txt"]:
-            s = (ROOT / name).read_text()
+            s = re.sub(r"<!-- Cloudflare Web Analytics -->.*?<!-- End Cloudflare Web Analytics -->", "", (ROOT / name).read_text(), flags=re.S)
             for bad in ("Part 107", "part-107", "part107", "P107", "FAA", "drone", "UAG", "608"):
                 self.assertNotIn(bad, s, f"{bad} in {name}")
 
