@@ -50,12 +50,12 @@ const ok = (c, m) => { console.log((c ? "PASS " : "FAIL ") + m); if (!c) fail.pu
   store = await page.evaluate(() => localStorage.getItem("navrules-field-prep-v1"));
   ok(!store || !JSON.parse(store).license, "invalid session_id does not unlock");
 
-  // Simulated return from checkout (format check only, no payment)
+  // Simulated return from checkout with a made-up session (must be refused)
   await page.goto(base + "/unlock.html?session_id=cs_test_simulated123", { waitUntil: "networkidle0" });
   store = await page.evaluate(() => localStorage.getItem("navrules-field-prep-v1"));
-  ok(store && !!JSON.parse(store).license, "checkout return with cs_ session unlocks");
+  ok(!store || !JSON.parse(store).license, "checkout return with an unverified cs_ session does not unlock");
   const ut = await page.evaluate(() => document.body.innerText);
-  ok(ut.includes("unlocked"), "unlock page says unlocked");
+  ok(!ut.includes("is unlocked"), "unlock page does not say unlocked");
 
   // Pro exam
   await page.goto(base + "/#exam", { waitUntil: "networkidle0" });

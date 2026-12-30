@@ -96,7 +96,7 @@ class Bank(unittest.TestCase):
 class Pages(unittest.TestCase):
     def test_no_leftover_branding(self):
         for name in PAGES + ["app.js", "config.js", "unlock.js", "sw.js", "reference.js", "manifest.webmanifest", "llms.txt"]:
-            s = re.sub(r"<!-- Cloudflare Web Analytics -->.*?<!-- End Cloudflare Web Analytics -->", "", (ROOT / name).read_text(), flags=re.S)
+            s = re.sub(r"<!-- Cloudflare Web Analytics -->.*?<!-- End Cloudflare Web Analytics -->", "", (ROOT / name).read_text(), flags=re.S).replace("license.608fieldprep.com", "")  # license service host
             for bad in ("Part 107", "part-107", "part107", "P107", "FAA", "drone", "UAG", "608"):
                 self.assertNotIn(bad, s, f"{bad} in {name}")
 
@@ -165,7 +165,7 @@ class Pro(unittest.TestCase):
 
     def test_storage_key(self):
         self.assertIn("navrules-field-prep-v1", (ROOT / "app.js").read_text())
-        self.assertIn("navrules-field-prep-v1", (ROOT / "unlock.js").read_text())
+        self.assertIn('data-store="navrules-field-prep-v1"', (ROOT / "unlock.html").read_text())
 
     def test_unlock_logic(self):
         res = node(r'''
@@ -174,13 +174,23 @@ const cfg = {provider:"stripe", stripe:{productId:"prod_test"}};
 (async () => {
   const bad = await L.verify("", cfg, {location:{protocol:"https:", hostname:"example.com"}});
   const plain = await L.verify("unlock", cfg, {location:{protocol:"https:", hostname:"example.com"}});
-  const good = await L.verify("cs_live_abc123", cfg, {location:{protocol:"https:", hostname:"example.com"}});
-  console.log(JSON.stringify({bad: bad.ok, plain: plain.ok, good: good.ok}));
+  // Purchases are verified by the license service; a code alone no longer unlocks.
+  const good = await L.verify("cs_live_abc123", cfg, {location:{protocol:"https:", hostname:"example.com"},
+    fetch: async () => ({ok:false, status:403, json: async () => ({ok:false, code:"invalid_purchase", error:"no"})})});
+  const payload = Buffer.from(JSON.stringify({v:1, product:"prod_test", email:"h", iat:new Date().toISOString(), ref:"m"})).toString("base64url");
+  const paid = await L.verify("cs_live_paid123", cfg, {location:{protocol:"https:", hostname:"example.com"},
+    fetch: async () => ({ok:true, status:200, json: async () => ({ok:true, product:"prod_test", token:"lic1." + payload + ".sig"})})});
+  const offline = await L.verify("cs_live_paid123", cfg, {location:{protocol:"https:", hostname:"example.com"},
+    fetch: async () => { throw new Error("offline"); }});
+  console.log(JSON.stringify({bad: bad.ok, plain: plain.ok, good: good.ok, paid: paid.ok, offline: offline.ok, offlineNetwork: !!offline.network}));
 })();
 ''')
         self.assertFalse(res["bad"])
         self.assertFalse(res["plain"])
-        self.assertTrue(res["good"])
+        self.assertFalse(res["good"])
+        self.assertTrue(res["paid"])
+        self.assertFalse(res["offline"])
+        self.assertTrue(res["offlineNetwork"])
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

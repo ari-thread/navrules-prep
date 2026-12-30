@@ -499,7 +499,7 @@
         (message ? '<p>' + esc(message) + '</p>' : "") +
         '<p class="unlock-price">$' + CFG.price + ' <small>one payment · no subscription</small></p><ul><li>All ' + Q.length + ' practice questions</li><li>Unlimited timed practice exams</li><li>Complete missed-question review</li></ul>' +
         (checkout ? '<a class="btn primary wide" href="' + esc(checkout) + '">Buy Nav Rules Pro for $' + CFG.price + ' →</a>' : '<div class="notice">Checkout is not available yet.</div>') +
-        '<p class="fine"><a href="./unlock.html">Already purchased? Restore Nav Rules Pro access</a></p>';
+        '<a class="btn wide restore-link" href="./unlock.html#restore">Already purchased? Restore purchase on this device</a>';
     }
     if (!dialog.open) dialog.showModal();
   }
@@ -540,15 +540,9 @@
         break;
       case "print": refFilter = ""; render(); window.print(); break;
       case "unlock": {
-        const checkout = L.safeUrl(CFG.stripe.checkoutUrl);
-        if (checkout && !isPro()) {
-          if (t.tagName === "A" && t.getAttribute("href") === checkout) break;
-          e.preventDefault();
-          window.location.assign(checkout);
-        } else {
-          if (t.tagName === "A") e.preventDefault();
-          openUnlock();
-        }
+        // Show the upgrade screen so returning buyers can restore instead of paying again.
+        e.preventDefault();
+        openUnlock();
         break;
       }
       case "close-unlock": dialog.close(); break;
@@ -618,4 +612,21 @@
   window.addEventListener("popstate", route);
   window.addEventListener("hashchange", route);
   route();
+
+  // Recheck purchased licenses at most once a day when online. Keep offline access
+  // if the network is unavailable; remove access only if the server rejects it.
+  L.watch({
+    cfg: CFG,
+    get: () => state.license,
+    set: lic => {
+      const wasPro = isPro();
+      state.license = lic;
+      if (!lic && state.session && state.session.items.some(i => !FREE.has(i.id))) state.session = null;
+      save();
+      if (wasPro !== isPro()) {
+        if (!isPro() && view === 'session' && !state.session) go('home');
+        else render();
+      }
+    }
+  });
 })();
