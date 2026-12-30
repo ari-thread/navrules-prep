@@ -8,7 +8,7 @@ const ok = (c, m) => { console.log((c ? "PASS " : "FAIL ") + m); if (!c) fail.pu
   const page = await browser.newPage();
   const errors = [];
   page.on("pageerror", e => errors.push(String(e)));
-  page.on("console", m => { if (m.type() === "error" && !/cloudflareinsights/.test(m.text() + (m.location().url || ""))) errors.push(m.text()); });
+  page.on("console", m => { if (m.type() === "error" && !/cloudflareinsights|608fieldprep\.com\/cdn-cgi\/rum/.test(m.text() + (m.location().url || ""))) errors.push(m.text()); });
   await page.setViewport({ width: 390, height: 844 });
   await page.goto(base + "/", { waitUntil: "networkidle0" });
   const h1 = await page.$eval("h1", e => e.textContent);
